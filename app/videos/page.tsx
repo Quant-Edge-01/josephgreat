@@ -14,12 +14,13 @@ export default function VideosPage() {
       <JsonLd data={webPageSchema(title, description, "/videos")} />
       <header className="studio-intro">
         <h1>Studio <em>experiments.</em></h1>
-        <p>Films I make to see where an idea can go. Want something like this for your brand? Let’s make it.</p>
+        <p>Films we make to see where an idea can go. Want something like this for your brand? Let’s make it.</p>
       </header>
       <figure className="studio-screening">
         <FilmPlayer />
         <figcaption><span className="studio-kicker">Studio film · 39 sec</span><strong>Port Version</strong></figcaption>
       </figure>
+      <p className="mx-auto mt-6 max-w-[850px] text-center text-sm">Featuring <Link href="/about-joseph" className="underline underline-offset-4">Yusuf and Roj</Link>.</p>
       <div className="studio-actions">
         <Link className="studio-cta" href="/#start">Get 3 free ideas ↗</Link>
       </div>

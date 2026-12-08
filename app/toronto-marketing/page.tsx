@@ -6,7 +6,7 @@ import JsonLd from '@/components/JsonLd';
 import { ServiceDocument, DocumentSection } from '@/components/ServiceDocument';
 
 const title = 'Creative marketing in Toronto.';
-const intro = 'Joseph The Great makes Reels, Meta ads and focused websites for small businesses in Toronto and the GTA. You work directly with Joseph.';
+const intro = 'Joseph The Great makes Reels, Meta ads and focused websites for small businesses in Toronto and the GTA. Yusuf leads creative and Roj handles sales and project coordination.';
 export const metadata = pageMetadata('Toronto Small Business Marketing | Joseph The Great', 'Reels, Meta ads and websites for Toronto small businesses. Independent studio, CAD $700–$1,800/month depending on scope. Explore services, prices and real cases.', '/toronto-marketing');
 
 export default function TorontoMarketing() {

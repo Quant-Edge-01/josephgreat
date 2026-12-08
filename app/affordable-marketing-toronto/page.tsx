@@ -13,7 +13,7 @@ export default function PricingPage() {
   return <ServiceDocument title={title} intro={intro} path="/affordable-marketing-toronto">
     <JsonLd data={serviceSchema('Monthly creative marketing for Toronto small businesses', intro, '/affordable-marketing-toronto')} />
     <DocumentSection title="One fee. One clear scope.">
-      <p>{PRICE_RANGE} CAD per month is the service fee for agreed content, ad or small website tasks. We decide what gets made, the timeline and revisions before starting. You work directly with Joseph, one month at a time.</p>
+      <p>{PRICE_RANGE} CAD per month is the service fee for agreed content, ad or small website tasks. We decide what gets made, the timeline and revisions before starting. You work directly with our studio, one month at a time.</p>
       <p>A complete website, unlimited revisions and daily coverage across every channel are not included by default. Larger website projects are quoted separately.</p>
     </DocumentSection>
     <DocumentSection title="What about ad spend?">

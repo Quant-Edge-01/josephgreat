@@ -19,10 +19,7 @@ import { EMAIL, IG_HANDLE, IG_URL, mailto } from "@/lib/site";
  * unreadable for the first 24px of scroll on the one page most likely to be
  * opened cold from an ad review or a lead form.
  *
- * Voice follows the rest of the site: "Joseph The Great" as the business, "I"
- * for the person. The Founder section states outright that there is no team
- * and no "we", and a policy that suddenly spoke as a company would read as
- * boilerplate pasted from somewhere else.
+ * Yusuf is the point of contact for privacy requests.
  */
 
 export const metadata: Metadata = pageMetadata(
@@ -84,7 +81,7 @@ export default function PrivacyPolicyPage() {
 
         <div className="mt-8 space-y-4 text-[1.02rem] leading-relaxed text-cream/80">
           <p>
-            Joseph The Great is a one-person creative marketing studio based in
+            Joseph The Great is a creative marketing studio based in
             Toronto, Ontario, Canada. This policy explains what information I collect
             when you contact the studio or use this website, what I do with it, and
             how you can ask to see or remove it.
@@ -256,7 +253,7 @@ export default function PrivacyPolicyPage() {
           <p>
             Information is kept on established, password-protected services with
             two-factor authentication enabled where it is available, and access is
-            limited to me — there is no team, and nobody else logs into these accounts.
+            limited to me.
           </p>
           <p>
             No method of transmitting or storing information online is completely

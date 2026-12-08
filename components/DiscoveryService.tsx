@@ -9,7 +9,7 @@ import { serviceSchema, webPageSchema } from '@/lib/seo';
 export default function DiscoveryService({ service }: { service: typeof DISCOVERY_SERVICES[number] }) {
   const path = `/${service.slug}`;
   const proof = workBySlug(service.proofSlug)!;
-  const summary = `Joseph The Great offers ${service.serviceType.toLowerCase()} for small businesses in Toronto and the GTA. Monthly work is CAD $700–$1,800 depending on the agreed deliverables; ad spend is separate. You work directly with Joseph. ${service.intro}`;
+  const summary = `Joseph The Great offers ${service.serviceType.toLowerCase()} for small businesses in Toronto and the GTA. Monthly work is CAD $700–$1,800 depending on the agreed deliverables; ad spend is separate. You work directly with the studio. ${service.intro}`;
   return <ServiceDocument title={service.title} intro={summary} path={path}>
     <JsonLd data={[webPageSchema(service.title, summary, path), serviceSchema(service.title, summary, path, service.serviceType)]} />
     <DocumentSection title="Is this for you?"><p>{service.buyer}</p></DocumentSection>

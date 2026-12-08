@@ -17,7 +17,7 @@ export default function Founder() {
           className="h-40 w-32 border border-neon/30 object-cover md:h-60 md:w-48"
         />
         <div>
-          <p className="t-mono text-neon">One person. Toronto.</p>
+          <p className="t-mono text-neon">Small studio. Toronto.</p>
           <h2 className="t-grotesk mt-4 text-[clamp(2rem,7vw,3.5rem)]">
             I’m Joseph.
             <span className="t-serif text-neon"> Yes, a real person.</span>

@@ -3,6 +3,7 @@ import { EMAIL, GOOGLE_BUSINESS_URL, IG_URL, PRICE_FLOOR, PRICE_CEILING, SITE_UR
 
 export const organizationId = `${SITE_URL}/#organization`;
 export const personId = `${SITE_URL}/about-joseph#person`;
+export const rojId = `${SITE_URL}/about-joseph#roj`;
 export const toronto = { '@type': 'City', name: 'Toronto', containedInPlace: { '@type': 'AdministrativeArea', name: 'Ontario, Canada' } };
 export const serviceArea = [toronto, { '@type': 'Place', name: 'Greater Toronto Area, Ontario, Canada' }];
 
@@ -17,9 +18,9 @@ export function pageMetadata(title: string, description: string, path: string, i
 export const organizationSchema = {
   '@context': 'https://schema.org', '@type': 'Organization', '@id': organizationId,
   name: 'Joseph The Great', url: SITE_URL, email: EMAIL,
-  description: 'Joseph The Great is an independent creative marketing studio led by Yusuf, known as Joseph, serving small businesses in Toronto and the Greater Toronto Area. Services include short-form content, creative advertising, Meta Ads and website work.',
+  description: 'Joseph The Great is an independent creative marketing studio with Yusuf (Joseph) leading creative and Roj handling sales and operations, serving small businesses in Toronto and the Greater Toronto Area. Services include short-form content, creative advertising, Meta Ads and website work.',
   contactPoint: { '@type': 'ContactPoint', email: EMAIL, contactType: 'project enquiries', availableLanguage: 'English' },
-  areaServed: serviceArea, sameAs: [IG_URL, GOOGLE_BUSINESS_URL], founder: { '@id': personId },
+  areaServed: serviceArea, sameAs: [IG_URL, GOOGLE_BUSINESS_URL], founder: { '@id': personId }, member: [{ '@id': personId }, { '@id': rojId }],
 };
 
 export function webPageSchema(name: string, description: string, path: string, type = 'WebPage') {

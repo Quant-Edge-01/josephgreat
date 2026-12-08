@@ -34,9 +34,9 @@ export const OFFER = {
   /** The ask, as a button. */
   cta: "Get 3 free ideas",
   /** The full promise. */
-  line: "Send me your business link. I’ll send back 3 free creative ideas.",
+  line: "Send us your business link. We’ll send back 3 free creative ideas.",
   /** What happens next, in the order people worry about it. */
-  reply: "I reply myself, usually within a day.",
+  reply: "We usually reply within a day.",
   /**
    * "No follow-up sequence" is marketing-insider language for a promise the
    * visitor cares about in plainer words. And a call is not forbidden — it is

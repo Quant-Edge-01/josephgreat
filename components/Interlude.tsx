@@ -27,7 +27,7 @@ const LINES = [
   "best before the trend ends",
   "not suitable for brand guidelines",
   "made in a small room in Toronto",
-  "no team, no retainer trap",
+  "small team, clear scope",
   "shake before viewing",
 ];
 

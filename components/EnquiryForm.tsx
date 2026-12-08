@@ -241,7 +241,7 @@ export default function EnquiryForm({
           Sent<span className="text-neon">.</span>
         </p>
         <p className="s-body mt-4 max-w-[34rem] text-cream/75">
-          I’ll send your three ideas to the contact you gave me. {OFFER.reply}
+          We’ll send your three ideas to the contact you provided. {OFFER.reply}
           Email replies come from <span className="text-neon">{EMAIL}</span>.
         </p>
         <p className="s-body mt-4 max-w-[34rem] text-cream/60">

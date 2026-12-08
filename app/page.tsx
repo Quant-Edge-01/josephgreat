@@ -51,9 +51,9 @@ export default function Page() {
 
       <section className="home-founder home-pad" id="joseph" aria-labelledby="home-founder-title">
         <MaskObject />
-        <h2 id="home-founder-title">Small studio.<br /><em>Actual human.</em></h2>
-        <p className="home-lead">I&apos;m Yusuf. Joseph to most people. I make the work myself.</p>
-        <Link href="/about-joseph" className="home-text-link">More about Joseph ↗</Link>
+        <h2 id="home-founder-title">Small studio.<br /><em>Two humans.</em></h2>
+        <p className="home-lead">I&apos;m Yusuf, also known as Joseph. I lead the creative and work with my friend Roj, who handles sales, client conversations and operations.</p>
+        <Link href="/about-joseph" className="home-text-link">Meet Yusuf and Roj ↗</Link>
       </section>
 
       <section className="home-contact home-pad" id="start" aria-labelledby="home-contact-title">

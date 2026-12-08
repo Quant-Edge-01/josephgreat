@@ -22,7 +22,7 @@ export function ServiceDocument({ title, intro, path, kicker = "Joseph The Great
       <div className="space-y-16 md:space-y-24">{children}</div>
       <section className="mx-auto mt-28 max-w-3xl border-t border-neon/25 pt-16 text-center md:mt-36" aria-labelledby="next-step">
         <h2 id="next-step" className="t-serif text-[clamp(2.6rem,6vw,4.5rem)] leading-none text-neon">An idea for your business?</h2>
-        <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-cream/80">Send me your business link. I’ll send back three creative ideas. Free, with no call required.</p>
+        <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-cream/80">Send us your business link. We’ll send back three creative ideas. Free, with no call required.</p>
         <Link href="#request-ideas" className="t-grotesk mt-8 inline-flex min-h-[56px] items-center bg-neon px-7 text-void">{OFFER.cta} →</Link>
         <div id="request-ideas" className="mx-auto mt-14 max-w-[34rem] scroll-mt-28 text-left"><EnquiryForm context={path === "/ai-search-toronto" ? "ai-search-toronto" : undefined} /></div>
         <p className="mt-7 flex flex-wrap justify-center gap-5 text-base"><a className="py-2 text-neon underline break-all" href={`mailto:${EMAIL}`}>Email Joseph</a><a className="py-2 text-neon underline" href={IG_URL}>DM on Instagram</a></p>

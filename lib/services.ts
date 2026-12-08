@@ -19,7 +19,7 @@ export const INDUSTRIES = [
   {
     slug: 'beauty-salon-marketing-toronto', name: 'Beauty & salons',
     title: 'Beauty salon marketing in Toronto',
-    description: 'Short-form content, Meta ads and booking-page work for Toronto beauty salons. Work directly with Joseph. CAD $700–$1,800/month depending on scope.',
+    description: 'Short-form content, Meta ads and booking-page work for Toronto beauty salons. Work directly with the studio. CAD $700–$1,800/month depending on scope.',
     intro: 'Turn your salon’s skill into content people can understand and a clear route to an appointment. I offer reels, Meta ads and website work for Toronto hair, nail, lash and beauty businesses.',
     problem: 'A feed of finished looks can leave a new customer unsure which service to choose, how much time to set aside or who will be doing the work. Start with one service you want to book more often and explain it clearly.',
     ideas: [
@@ -67,7 +67,7 @@ export const INDUSTRIES = [
   {
     slug: 'retail-marketing-toronto', name: 'Shops & local retail',
     title: 'Retail marketing in Toronto',
-    description: 'Product reels, local Meta ads and website work for independent Toronto shops. Work directly with Joseph at CAD $700–$1,800/month depending on scope.',
+    description: 'Product reels, local Meta ads and website work for independent Toronto shops. Work directly with the studio at CAD $700–$1,800/month depending on scope.',
     intro: 'Show people what is worth coming in for. I offer product videos, Meta ads and website work for independent shops and local retail businesses in Toronto.',
     problem: 'A product photo shows what is on the shelf. A useful video can show how it works, how to choose between options or why someone would want to see it in person. The next step should match whether the shop sells in-store, online or through enquiries.',
     ideas: [
