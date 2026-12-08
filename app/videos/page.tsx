@@ -1,0 +1,28 @@
+import Link from "next/link";
+import FilmPlayer from "@/components/FilmPlayer";
+import JsonLd from "@/components/JsonLd";
+import { pageMetadata, webPageSchema } from "@/lib/seo";
+import "../studio-pages.css";
+
+const title = "Videos | Joseph The Great";
+const description = "Experimental films from Joseph The Great. If you want something in this style, we can make it for your brand.";
+export const metadata = pageMetadata(title, description, "/videos", "/films/port-version.webp");
+
+export default function VideosPage() {
+  return (
+    <main id="main" tabIndex={-1} className="studio-page">
+      <JsonLd data={webPageSchema(title, description, "/videos")} />
+      <header className="studio-intro">
+        <h1>Studio <em>experiments.</em></h1>
+        <p>Films I make to see where an idea can go. Want something like this for your brand? Let’s make it.</p>
+      </header>
+      <figure className="studio-screening">
+        <FilmPlayer />
+        <figcaption><span className="studio-kicker">Studio film · 39 sec</span><strong>Port Version</strong></figcaption>
+      </figure>
+      <div className="studio-actions">
+        <Link className="studio-cta" href="/#start">Get 3 free ideas ↗</Link>
+      </div>
+    </main>
+  );
+}

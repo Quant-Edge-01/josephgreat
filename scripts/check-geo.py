@@ -27,7 +27,9 @@ class Page(HTMLParser):
 def fetch(path, ua='Mozilla/5.0'):
     try:
         with urllib.request.urlopen(urllib.request.Request(base+path, headers={'User-Agent':ua}),timeout=30) as r:
-            return r.status, r.headers, r.read().decode(), r.url
+            content_type = r.headers.get_content_type()
+            body = r.read().decode() if content_type.startswith('text/') or content_type.endswith('xml') else ''
+            return r.status, r.headers, body, r.url
     except urllib.error.HTTPError as e: return e.code,e.headers,e.read().decode(),e.url
 
 status,headers,robots,_=fetch('/robots.txt'); assert status==200
@@ -38,7 +40,7 @@ rp=urllib.robotparser.RobotFileParser();rp.parse(robots.splitlines())
 status,headers,xml,_=fetch('/sitemap.xml'); assert status==200
 assert 'xml' in headers.get('Content-Type','')
 urls=[n.text for n in ET.fromstring(xml).findall('{*}url/{*}loc')]
-assert len(urls)==22 and len(set(urls))==22, urls
+assert len(urls)==24 and len(set(urls))==24, urls
 pages={}
 for url in urls:
     assert url.startswith(canonical_origin+'/')
@@ -96,4 +98,4 @@ for ua in ['OAI-SearchBot/1.4','Googlebot','bingbot','ChatGPT-User']:
     page=Page(html)
     assert status==200 and page.canonicals==[canonical_origin+'/services/gym-marketing-toronto']
     assert 'Spartan' in ' '.join(page.text)
-print('PASS: 22 indexable pages, discovery links/anchors, 404s, legacy redirects, crawler UA responses')
+print('PASS: 24 indexable pages, discovery links/anchors, 404s, legacy redirects, crawler UA responses')

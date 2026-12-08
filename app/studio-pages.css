@@ -1,0 +1,26 @@
+.studio-page { min-height: 100vh; padding: 146px clamp(20px, 5vw, 80px) 100px; background: #f7f6f2; color: #171412; }
+.studio-intro { max-width: 950px; margin: 0 auto clamp(38px, 7vw, 78px); text-align: center; }
+.studio-intro h1 { font-size: clamp(3.1rem, 9vw, 8rem); line-height: .92; letter-spacing: -.075em; font-weight: 700; }
+.studio-intro em { color: #a02c1a; font-family: var(--ff-display), Georgia, serif; font-weight: 400; }
+.studio-intro > p { max-width: 33rem; margin: 25px auto 0; font-size: clamp(1rem, 1.8vw, 1.25rem); }
+.studio-results { max-width: 1000px; margin: 0 auto; border: 1px solid #b5a89a; background: #fffaf4; box-shadow: 7px 8px 0 #a02c1a; }
+.studio-results article + article { border-top: 1px solid #b5a89a; }
+.studio-result { display: grid; grid-template-columns: 1.2fr 1fr auto; align-items: center; gap: 24px; padding: clamp(20px, 4vw, 42px); text-decoration: none; }
+.studio-result:hover { background: #f0e5d9; }
+.studio-kicker { color: #8b301f; font: 500 .75rem/1.5 var(--ff-mono), monospace; letter-spacing: .07em; text-transform: uppercase; }
+.studio-result h2 { margin-top: 8px; font-size: clamp(1.55rem, 4vw, 3.25rem); line-height: 1; letter-spacing: -.06em; font-weight: 700; }
+.studio-number { color: #a02c1a; font-size: clamp(2.5rem, 6vw, 5rem); line-height: .92; letter-spacing: -.07em; font-weight: 700; margin-bottom: 6px; }
+.studio-arrow { font-size: 1.5rem; }
+.studio-actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 16px 28px; margin: 44px auto 0; }
+.studio-actions a { display: inline-flex; min-height: 44px; align-items: center; text-decoration: underline; text-underline-offset: .2em; }
+.studio-actions .studio-cta { background: #171412; color: #fffaf4; padding: 0 1rem; text-decoration: none; }
+.studio-screening { margin: 0 auto; max-width: 850px; padding: clamp(10px, 2vw, 20px); background: #171412; border: 1px solid #442b23; box-shadow: 7px 8px 0 #a02c1a; color: #fffaf4; }
+.studio-screening video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; max-height: 72svh; background: #090807; object-fit: contain; }
+.studio-screening figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 4px 3px; }
+.studio-screening .studio-kicker { color: #f2b38d; }
+@media (max-width: 620px) {
+  .studio-page { padding-top: 154px; }
+  .studio-result { grid-template-columns: 1fr auto; gap: 13px; }
+  .studio-result-detail { grid-row: 2; }
+  .studio-arrow { grid-column: 2; grid-row: 1; }
+}

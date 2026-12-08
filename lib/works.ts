@@ -217,7 +217,7 @@ const SEEDS: WorkSeed[] = [
     stats: [
       { value: "33.1M", label: "lifetime views" },
       { value: "+324.4K", label: "net subscribers gained" },
-      { value: "8.5M", label: "best single short" },
+      { value: "8.4M", label: "views on one Short" },
       { value: "6", label: "shorts past 1M" },
     ],
     cover: "/works/joeroblox85/02.jpg",
@@ -235,6 +235,13 @@ const SEEDS: WorkSeed[] = [
         h: 1200,
         alt: "YouTube Studio analytics showing 19,314,092 views in the last 365 days",
         caption: "19.3M of those landed inside a single 365-day window.",
+      },
+      {
+        src: "/works/joeroblox85/shorts-studio.webp",
+        w: 1320,
+        h: 447,
+        alt: "YouTube Studio shows 8.4 million views since publication for one Short",
+        caption: "December YouTube Studio snapshot: 8.4M views on a single Short.",
       },
       {
         src: "/works/joeroblox85/03.jpg",

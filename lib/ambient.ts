@@ -86,6 +86,7 @@ export class Ambient {
   private step = 0;
   private nextNoteAt = 0;
   private running = false;
+  private filmPlaying = false;
   private level = 0;
   private listeners = new Set<(on: boolean) => void>();
 
@@ -228,7 +229,7 @@ export class Ambient {
     this.running = true;
     if (this.el) void this.el.play().catch(() => {});
 
-    this.rampTo(MASTER, FADE_IN);
+    this.rampTo(this.filmPlaying ? 0 : MASTER, FADE_IN);
 
     if (!TRACK_URL && this.timer === null) {
       this.nextNoteAt = ctx.currentTime + 0.06;
@@ -236,6 +237,11 @@ export class Ambient {
     }
     this.emit();
     return true;
+  }
+
+  setFilmPlaying(playing: boolean) {
+    this.filmPlaying = playing;
+    if (this.running && this.ctx && this.master) this.rampTo(playing ? 0 : MASTER, 0.15);
   }
 
   stop() {

@@ -120,6 +120,7 @@ export function retainerLine(now: Date = new Date()) {
  * be allowed to disagree.
  */
 export const UNGATED_PATHS = [
+  "/results", "/videos",
   "/meta-ads-toronto", "/instagram-reels-toronto", "/creative-marketing-toronto",
   "/websites-for-small-businesses-toronto", "/service-areas", "/case-studies",
   "/ai-search-toronto", "/works/tiktok-collaboration",
