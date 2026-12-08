@@ -43,12 +43,12 @@ export default function ResultsPage() {
           <Link href="/ai-search-toronto#geo-pilot-results" className="studio-result">
             <div>
               <p className="studio-kicker">Experimental pilot · Google Search</p>
-              <h2>Early GEO results</h2>
+              <h2>Seven-day GEO test</h2>
             </div>
             <div className="studio-result-detail">
-              <p className="studio-number">146</p>
-              <p>impressions · 4 clicks</p>
-              <p>Three-month Search Console snapshot reviewed after roughly 10 days of testing.</p>
+              <p className="studio-number">78</p>
+              <p>impressions · 2 clicks</p>
+              <p>Google Search Console · Nov 29–Dec 5, 2026.</p>
             </div>
             <span className="studio-arrow" aria-hidden="true">↗</span>
           </Link>
