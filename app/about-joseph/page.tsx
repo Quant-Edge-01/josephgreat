@@ -1,3 +1,4 @@
+import { PRICE_RANGE } from '@/lib/site';
 import Image from 'next/image';
 import Link from 'next/link';
 import { EMAIL, GOOGLE_BUSINESS_URL, IG_URL, IG_HANDLE, SITE_URL } from '@/lib/site';
@@ -25,7 +26,7 @@ export default function AboutJoseph() {
       <p>For local businesses, see <Link className="text-neon underline" href="/works/dream-alteration">Dream Alterations</Link> for a Meta campaign that started 59 conversations, and <Link className="text-neon underline" href="/works/spartan-gymnastics">Spartan Gymnastics</Link> for short-form reach. Each case includes the limits of what was measured.</p>
     </DocumentSection>
     <DocumentSection title="Working together">
-      <p>Roj finds new clients, talks through what they need and keeps projects moving. I handle the creative work. You can see us both in <Link className="text-neon underline" href="/videos">Port Version</Link>. Monthly work is CAD $700–$1,800 depending on scope; ad spend is separate.</p>
+      <p>Roj finds new clients, talks through what they need and keeps projects moving. I handle the creative work. You can see us both in <Link className="text-neon underline" href="/videos">Port Version</Link>. Monthly work is CAD {PRICE_RANGE} depending on scope; ad spend is separate.</p>
       <p><a href={IG_URL} className="text-neon underline">{IG_HANDLE}</a> · <a href={`mailto:${EMAIL}`} className="text-neon underline break-all">{EMAIL}</a> · <a href={GOOGLE_BUSINESS_URL} className="text-neon underline">Google profile</a></p>
     </DocumentSection>
   </ServiceDocument>;

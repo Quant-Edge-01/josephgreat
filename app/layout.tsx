@@ -8,7 +8,7 @@ import { SITE_URL, UNGATED_PATHS } from "@/lib/site";
 import ContactProvider from "@/components/ContactProvider";
 
 import { SiteFooter, SiteNav } from "@/components/SiteChrome";
-import { PRICE_CEILING, PRICE_FLOOR } from "@/lib/site";
+import { PRICE_RANGE } from "@/lib/site";
 import "./globals.css";
 
 const sans = Archivo({
@@ -32,7 +32,7 @@ const mono = DM_Mono({
   display: "swap",
 });
 
-const PRICE = `$${PRICE_FLOOR}–$${PRICE_CEILING.toLocaleString()} CAD`;
+const PRICE = `${PRICE_RANGE} CAD`;
 const BLURB = `Creative marketing in Toronto. Reels, ads and websites to make your business memorable and help attract customers. ${PRICE}/month depending on scope. Get 3 free creative ideas.`;
 
 export const metadata: Metadata = {

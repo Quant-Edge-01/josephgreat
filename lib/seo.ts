@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { EMAIL, GOOGLE_BUSINESS_URL, IG_URL, PRICE_FLOOR, PRICE_CEILING, SITE_URL } from './site';
+import { EMAIL, GOOGLE_BUSINESS_URL, IG_URL, PRICE_FLOOR, PRICE_CEILING, PRICE_RANGE, SITE_URL } from './site';
 
 export const organizationId = `${SITE_URL}/#organization`;
 export const personId = `${SITE_URL}/about-joseph#person`;
@@ -37,7 +37,7 @@ export function serviceSchema(name: string, description: string, path: string, s
     name, description, url: `${SITE_URL}${path}`, serviceType,
     provider: { '@id': organizationId }, areaServed: serviceArea,
     offers: { '@type': 'Offer', url: `${SITE_URL}/affordable-marketing-toronto`,
-      description: 'CAD $700–$1,800 per month depending on agreed scope. Ad spend is separate. A full website and every service are not automatically included.',
+      description: `CAD ${PRICE_RANGE} per month depending on agreed scope. Ad spend is separate. A full website and every service are not automatically included.`,
       priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: PRICE_FLOOR, maxPrice: PRICE_CEILING, priceCurrency: 'CAD', unitText: 'month' },
     },
   };

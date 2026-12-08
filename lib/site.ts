@@ -15,8 +15,8 @@ export const GOOGLE_BUSINESS_URL =
   "https://www.google.com/maps?cid=8034545054644969661";
 
 export const PRICE_FLOOR = 700;
-export const PRICE_CEILING = 1800;
-export const PRICE_RANGE = `$${PRICE_FLOOR}–$${PRICE_CEILING.toLocaleString()}`;
+export const PRICE_CEILING = 2700;
+export const PRICE_RANGE = `$${PRICE_FLOOR}–$${PRICE_CEILING.toLocaleString("en-CA")}`;
 
 export const mailto = (subject = "Project") =>
   `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}`;
