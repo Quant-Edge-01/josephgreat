@@ -31,6 +31,22 @@ export default function AiSearchPage() {
         </div>
       </div>
     </DocumentSection>
+    <DocumentSection title="Early GEO pilot results">
+      <div id="geo-pilot-results" className="space-y-5">
+        <p>We reviewed an early snapshot after roughly 10 days of experimental GEO testing. The figures below are from Google Search Console with the three-month filter selected. The screenshot does not identify the site, and these totals are not limited to the test dates.</p>
+        <dl className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+          <div><dt>Impressions</dt><dd className="t-grotesk text-3xl text-neon">146</dd></div>
+          <div><dt>Clicks</dt><dd className="t-grotesk text-3xl text-neon">4</dd></div>
+          <div><dt>Click-through rate</dt><dd className="t-grotesk text-3xl text-neon">2.7%</dd></div>
+          <div><dt>Avg. position</dt><dd className="t-grotesk text-3xl text-neon">27.4</dd></div>
+        </dl>
+        <figure>
+          <Image src="/geo/search-console-december-2026.webp" width={1600} height={925} sizes="(min-width: 900px) 896px, 90vw" alt="Google Search Console Web performance with a three-month filter: 146 impressions, 4 clicks, 2.7% click-through rate, and 27.4 average position." className="h-auto w-full border border-neon/25" />
+          <figcaption className="mt-3 text-sm text-cream/70">Google Search Console · Web search · December 2026 snapshot</figcaption>
+        </figure>
+        <p>ChatGPT recommendations, ChatGPT referrals and the effect of GEO on these numbers are still unverified.</p>
+      </div>
+    </DocumentSection>
     <DocumentSection title="Can you guarantee a recommendation?">
       <p>Recommendations and citations vary with the question and the search system. I can improve what your site makes available and measure what shows up over time.</p>
     </DocumentSection>

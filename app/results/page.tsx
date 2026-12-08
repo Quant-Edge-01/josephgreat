@@ -4,7 +4,7 @@ import { pageMetadata, webPageSchema } from "@/lib/seo";
 import "../studio-pages.css";
 
 const title = "Results | Joseph The Great";
-const description = "Selected results from Joseph The Great: YouTube, Quant Larper, Dream Alterations and organic TikTok.";
+const description = "Selected results from Joseph The Great: YouTube, Quant Larper, Dream Alterations, organic TikTok and an early GEO pilot.";
 export const metadata = pageMetadata(title, description, "/results");
 
 const results = [
@@ -39,6 +39,20 @@ export default function ResultsPage() {
             </Link>
           </article>
         ))}
+        <article>
+          <Link href="/ai-search-toronto#geo-pilot-results" className="studio-result">
+            <div>
+              <p className="studio-kicker">Experimental pilot · Google Search</p>
+              <h2>Early GEO results</h2>
+            </div>
+            <div className="studio-result-detail">
+              <p className="studio-number">146</p>
+              <p>impressions · 4 clicks</p>
+              <p>Three-month Search Console snapshot reviewed after roughly 10 days of testing.</p>
+            </div>
+            <span className="studio-arrow" aria-hidden="true">↗</span>
+          </Link>
+        </article>
       </div>
       <div className="studio-actions">
         <a href="https://www.youtube.com/channel/UCEGBkY1pOsm1IFWn6L_04Qw">Visit Joe Roblox on YouTube ↗</a>

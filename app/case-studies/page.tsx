@@ -34,6 +34,10 @@ export default function Page() {
   return <ServiceDocument title={title} intro={intro} path="/case-studies">
     <JsonLd data={webPageSchema(title, intro, '/case-studies')} />
     <DocumentSection title="Selected work"><Cases /></DocumentSection>
+    <DocumentSection title="In testing: GEO pilot">
+      <p>Early Google Search Console snapshot: 146 impressions and 4 clicks with a three-month filter. We reviewed the snapshot after roughly 10 days of experimental testing.</p>
+      <Link href="/ai-search-toronto#geo-pilot-results" className="text-neon underline">See the GEO pilot evidence ↗</Link>
+    </DocumentSection>
     <p className="mx-auto max-w-3xl text-base text-cream/65">Dream’s nine qualified leads are owner-reported; bookings and sales were not tracked in that case. Quant Larper’s 25 paid purchases are founder-reported without a published transaction record. Views alone do not prove sales.</p>
   </ServiceDocument>;
 }
