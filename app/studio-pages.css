@@ -15,7 +15,8 @@
 .studio-actions a { display: inline-flex; min-height: 44px; align-items: center; text-decoration: underline; text-underline-offset: .2em; }
 .studio-actions .studio-cta { background: #171412; color: #fffaf4; padding: 0 1rem; text-decoration: none; }
 .studio-screening { margin: 0 auto; max-width: 850px; padding: clamp(10px, 2vw, 20px); background: #171412; border: 1px solid #442b23; box-shadow: 7px 8px 0 #a02c1a; color: #fffaf4; }
-.studio-screening video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; max-height: 72svh; background: #090807; object-fit: contain; }
+.studio-screening + .studio-screening { margin-top: clamp(32px, 6vw, 64px); }
+.studio-screening video { display: block; width: 100%; height: auto; aspect-ratio: auto; max-height: 72svh; background: #090807; object-fit: contain; }
 .studio-screening figcaption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 4px 3px; }
 .studio-screening .studio-kicker { color: #f2b38d; }
 @media (max-width: 620px) {
