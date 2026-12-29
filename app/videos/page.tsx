@@ -6,7 +6,7 @@ import "../studio-pages.css";
 
 const title = "Videos | Joseph The Great";
 const description = "Experimental films from Joseph The Great. If you want something in this style, we can make it for your brand.";
-export const metadata = pageMetadata(title, description, "/videos", "/films/boots-v1-poster.webp");
+export const metadata = pageMetadata(title, description, "/videos", "/films/port-version.webp");
 
 export default function VideosPage() {
   return (
@@ -16,10 +16,6 @@ export default function VideosPage() {
         <h1>Studio <em>experiments.</em></h1>
         <p>Films we make to see where an idea can go. Want something like this for your brand? Let’s make it.</p>
       </header>
-      <figure className="studio-screening">
-        <FilmPlayer title="Boots V1" src="/films/boots-v1.mp4" poster="/films/boots-v1-poster.webp" width={960} height={720} />
-        <figcaption><span className="studio-kicker">Portfolio No. 1 · 19 sec</span><strong>Boots V1</strong></figcaption>
-      </figure>
       <figure className="studio-screening">
         <FilmPlayer title="Port Version" src="/films/port-version.mp4" poster="/films/port-version.webp" width={960} height={720} />
         <figcaption><span className="studio-kicker">Studio film · 39 sec</span><strong>Port Version</strong></figcaption>
